@@ -10,7 +10,7 @@ public class Starter extends Application {
 
     @Override
     public void start(Stage stage) throws Exception {
-        stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("/Login_Page.fxml"))));
+        stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("/view/Login_Page.fxml"))));
         stage.show();
     }
 }

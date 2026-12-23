@@ -1,0 +1,43 @@
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #e2f3fc);
+}
+
+.title {
+    -fx-text-fill: #173b5e;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.input-field {
+    -fx-background-color: #f8fcff;
+    -fx-border-color: #aed3e7;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+}
+
+.input-field:focused {
+    -fx-border-color: #27aeea;
+    -fx-effect: dropshadow(gaussian, #27aeea, 10, 0.2, 0, 0);
+}
+
+.sign-in-button {
+    -fx-background-color: linear-gradient(to right, #1f93d9, #49c6f4);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+}
+
+.sign-in-button:hover {
+    -fx-background-color: #168dcc;
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+}
+
+.forgot-label {
+    -fx-text-fill: #e44343;
+    -fx-cursor: hand;
+}
